@@ -35,18 +35,27 @@ But also wandering through: <p>
 - My main experience is in software development of desktop applications using C#.NET and WPF;
 - I also use Python a lot for systems integration and for automating daily tasks to help make life easier for my teammates;
 - My main database experience is with PostgreSQL;
+- The projects I worked on are focused on data reliability and accuracy (very important aspects in industrial automation);
+- Worked a lot with FDT Specification 1.2.1, developing both:
+  - The Frame Application part (C# desktop application), which provide access to pieces of software called "DTMs", which in turn are able to communicate to their physical devices counterpart;
+  - DTMs (C++ application), which provide both UI for configuration and protocol capabilities to communicate with physical devices;
 - I have started programming with C and C++ in 2009 and I have been using C# since 2010;
 
 
 ### 🌱 What else I like/study
-- I have studied Python for 3 years with [JetBrains Academy](https://hyperskill.org/profile/58378721);
+- I have studied Python and Docker with JetBrains Academy, a platform I discovered through TDC in 2020:
+  - Here is my [Profile](https://hyperskill.org/profile/58378721), if you'd like to have a look;
   - My repositories here are mostly focused on these studies;
   - The JetBrains Academy content includes Django and a little bit of data science as well;
-- I am currently studying Docker also with JetBrains Academy;
+- I am currently focusing on expanding my .NET knowledge to the newer framework versions;
+- I like studying languages in general (both languages to speak and programming languages);
+  - Languages I speak: English, Spanish and I am a native speaker of Brazilian Portuguese of course;
+  - Languages I am still struggling with: French, Norwegian;
+  - Last language I started: Korean 😅;
+  - Programming languages I delved into at some point in time: JavaScript, TypeScript;
 - I have used (and I really enjoyed) development kits like Arduino and RaspberryPi (I even used Arduino for my final project at the university);
 - I have worked a lot with Matlab and Simulink during the university (maybe I should upload that old stuff here 🤔);
 - I’m really curious about game development, but never went hands-on with it;
-- I like studying languages in general (both languages to speak and programming languages);
 - I also like 3D modelling and keep it as a hobby (I have used ProEngineer and Solid Works in the past, but lately I have been preferring Blender);
 
 
