@@ -5,20 +5,27 @@
 <a href="https://www.linkedin.com/in/ivanelisandro/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="https://hyperskill.org/profile/58378721"><img src="https://img.shields.io/badge/JetBrains%20Academy-000?style=for-the-badge&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y%2BmAAAACVBMVEUAAAB%2Ff3%2F%2F%2F%2F8xd7cSAAAAS0lEQVR42rXSAQbAQBAEwU3%2B%2F%2BjAomgC5xoYBTDz%2FnQDHzA2QayIFbEiVsREragVtaJW1IqaqBW1oibWQGznIhbEDMSCWFATD079AZUoBCw64p5dAAAAAElFTkSuQmCC"></a>
 
-
 ### 😄 Pronouns:
 He/him
 
-
 ## Tech review:
-Mostly focused on: <p>
+
+**Certifications:**
+- AZ-900 Microsoft Certified: Azure Fundamentals: [click to view](https://learn.microsoft.com/api/credentials/share/en-us/IvanSilva-7625/A4FB37F1EEB42883?sharingId=4F5CFEDEA0D80147)
+- AI-901 Microsoft Certified: Azure AI Fundamentals: [click to view](https://learn.microsoft.com/api/credentials/share/en-us/IvanSilva-7625/2B83A99B712E0564?sharingId=4F5CFEDEA0D80147)
+- SC-900 Microsoft Certified: Security, Compliance, and Identity Fundamentals: [click to view](https://learn.microsoft.com/api/credentials/share/en-us/IvanSilva-7625/319D4602394A0DA2?sharingId=4F5CFEDEA0D80147)
+
+**Mostly focused on:**
+<p>
 <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white">
 <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white">
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
 <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white">
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white">
+</p>
 
-But also wandering through: <p>
+**But also wandering through:**
+<p>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
 <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white">
@@ -27,18 +34,19 @@ But also wandering through: <p>
 <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white">
 <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white">
 <img src="https://img.shields.io/badge/docker-257bd6?style=for-the-badge&logo=docker&logoColor=white">
-
+</p>
 
 ## 🔭 What I do
 - I’m a Control and Automation Engineer currently working as Senior Software Developer;
 - I have been working in software development for industrial automation since 2015;
 - My main experience is in software development of desktop applications using C#.NET and WPF;
+- The desktop applications I developed were modular applications, which had features added/modified through the implementation of plugins;
 - I also use Python a lot for systems integration and for automating daily tasks to help make life easier for my teammates;
 - My main database experience is with PostgreSQL;
 - The projects I worked on are focused on data reliability and accuracy (very important aspects in industrial automation);
 - Worked a lot with FDT Specification 1.2.1, developing both:
-  - The Frame Application part (C# desktop application), which provide access to pieces of software called "DTMs", which in turn are able to communicate to their physical devices counterpart;
-  - DTMs (C++ application), which provide both UI for configuration and protocol capabilities to communicate with physical devices;
+  - The **Frame Application** part (C# desktop application), which provide access to pieces of software called **DTMs**, which in turn are able to communicate to their physical devices counterpart;
+  - **DTMs** (C++ application), which provide both UI for configuration and protocol capabilities to communicate with physical devices;
 - I have started programming with C and C++ in 2009 and I have been using C# since 2010;
 
 
