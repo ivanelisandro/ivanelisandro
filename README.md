@@ -11,9 +11,9 @@ He/him
 ## Tech review:
 
 **Certifications:**
-- AZ-900 Microsoft Certified: Azure Fundamentals: [click to view](https://learn.microsoft.com/api/credentials/share/en-us/IvanSilva-7625/A4FB37F1EEB42883?sharingId=4F5CFEDEA0D80147)
-- AI-901 Microsoft Certified: Azure AI Fundamentals: [click to view](https://learn.microsoft.com/api/credentials/share/en-us/IvanSilva-7625/2B83A99B712E0564?sharingId=4F5CFEDEA0D80147)
-- SC-900 Microsoft Certified: Security, Compliance, and Identity Fundamentals: [click to view](https://learn.microsoft.com/api/credentials/share/en-us/IvanSilva-7625/319D4602394A0DA2?sharingId=4F5CFEDEA0D80147)
+- AZ-900 Microsoft Certified: Azure Fundamentals ([click to view](https://learn.microsoft.com/api/credentials/share/en-us/IvanSilva-7625/A4FB37F1EEB42883?sharingId=4F5CFEDEA0D80147))
+- AI-901 Microsoft Certified: Azure AI Fundamentals ([click to view](https://learn.microsoft.com/api/credentials/share/en-us/IvanSilva-7625/2B83A99B712E0564?sharingId=4F5CFEDEA0D80147))
+- SC-900 Microsoft Certified: Security, Compliance, and Identity Fundamentals ([click to view](https://learn.microsoft.com/api/credentials/share/en-us/IvanSilva-7625/319D4602394A0DA2?sharingId=4F5CFEDEA0D80147))
 
 **Mostly focused on:**
 <p>
