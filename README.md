@@ -39,7 +39,7 @@ He/him
 </p>
 
 ## 🔭 What I do
-- I’m a Control and Automation Engineer currently working as Senior Software Developer;
+- I’m a Control and Automation Engineer and Software Developer;
 - I have been working in software development for industrial automation since 2015;
 - My main experience is in software development of desktop applications using C#.NET and WPF;
 - The desktop applications I developed were modular applications, which had features added/modified through the implementation of plugins;
